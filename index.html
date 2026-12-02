@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USB Auto Typer — Download C++ Windows App</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a30;
+      --border: #243055;
+      --text: #eef2ff;
+      --muted: #9aa7cc;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --success: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #172347 0%, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.16);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 640px;
+      margin: 0 0 28px;
+    }
+    .download-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      margin-bottom: 32px;
+    }
+    .dl-info h2 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+    .dl-meta {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin: 0;
+    }
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15.5px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      transition: background 0.15s ease, transform 0.1s ease;
+      white-space: nowrap;
+    }
+    .dl-btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+    .checksum {
+      margin-top: 12px;
+      font-family: "Consolas", monospace;
+      font-size: 12px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .feature {
+      background: rgba(18, 26, 48, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .feature h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+    }
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .steps {
+      background: rgba(18, 26, 48, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+    .steps h3 {
+      margin: 0 0 12px;
+      font-size: 17px;
+    }
+    .steps ol {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    .steps li {
+      margin-bottom: 6px;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--text);
+      font-family: "Consolas", monospace;
+      font-size: 13px;
+    }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Native C++ Win32 App</span>
+    <h1>USB Auto Typer</h1>
+    <p class="subtitle">
+      A lightweight, always-on-top Windows auto-typer built in C++ using Win32 <code>SendInput</code>.
+      Paste text, set a start delay, and click any target window to type automatically.
+    </p>
+
+    <div class="download-card">
+      <div class="dl-info">
+        <h2>AutoTyper.exe (Standalone)</h2>
+        <p class="dl-meta">Windows 10 / 11 &bull; Static C++ Build (~2.0 MB) &bull; No installer or runtime required</p>
+        <div class="checksum">
+          SHA-256: <code>54E7303921BCE37CD3C901725B0185973CD0E5AEBF092B7150B3E42CA2182C9A</code>
+        </div>
+      </div>
+      <a class="dl-btn" href="./downloads/AutoTyper.exe" download="AutoTyper.exe">
+        &#11015; Download AutoTyper.exe
+      </a>
+    </div>
+
+    <div class="grid">
+      <div class="feature">
+        <h3>Floating Small UI</h3>
+        <p>Compact window with a <strong>Pin on top</strong> toggle so it stays visible while you switch to your target app.</p>
+      </div>
+      <div class="feature">
+        <h3>Unicode &amp; Layout Aware</h3>
+        <p>Uses <code>VkKeyScanExW</code> with <code>KEYEVENTF_UNICODE</code> fallback to type symbols, tabs, and newlines accurately.</p>
+      </div>
+      <div class="feature">
+        <h3>Full Control</h3>
+        <p>Configure repeat count, start countdown, keystroke delay (ms), newline between repeats, and instant <strong>Stop</strong>.</p>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h3>How to Use</h3>
+      <ol>
+        <li>Click <strong>Download AutoTyper.exe</strong> above and run the executable on Windows.</li>
+        <li>Paste or write the text you want typed.</li>
+        <li>Adjust <strong>Count</strong>, <strong>Delay (s)</strong>, and <strong>Key (ms)</strong> if needed.</li>
+        <li>Click <strong>Write</strong>, then click inside your target window before the countdown ends.</li>
+      </ol>
+    </div>
+
+    <footer>
+      USB Auto Typer &bull; Native Win32 C++ Executable
+    </footer>
+  </div>
+</body>
+</html>
